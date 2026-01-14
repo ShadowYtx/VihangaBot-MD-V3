@@ -1,142 +1,101 @@
 {
-    "name": "VIHANA MD",
-    "description": "whatsapp md bot build with nodejs",
-    "repository": "https://github.com/vihangayt0/VihangaBot-MD-V2",
-    "logo": "https://telegra.ph/file/88d6fdeff08bbc4945901.jpg",
-    "keywords": ["nodejs", "bot", "whatsapp bot", "whatsapp automation", "multi device"],
-    "env": {
+  "name": "Astro-MD V2",
+  "description": "whatsapp md bot build with nodejs",
+  "repository": "https://github.com/edm-official/whatsapp-base",
+  "logo": "",
+  "keywords": ["nodejs", "bot", "whatsapp bot", "whatsapp automation", "multi device"],
+  "env": {
   
-"WELCOME_AND_GOODBYE" :{
-    "description" : "IF YOU NEED TO OFF THIS TYPE : false",
+"ALIVE_MSG" :{
+    "description" : "alive message",
+    "required" : true,
+  "value" : "Alive now"
+    },
+ "SESSION_ID": {
+    "description": "Please put your SESSION_ID here,if you don't have visit https://secktorbot.herokuapp.com/session ",
+       "required" : true,
+  "value" : ""
+  },
+  "ANTI_LINK" :{
+    "description" : "Auto Delete Link",
     "required" : true,
   "value" : "true"
-    },
-  
-        "AUTO_BIO" :{
-    "description" : "IF YOU NEED TO OFF THIS TYPE : false",
+},  
+      "ANTI_SPAM" :{
+    "description" : "Auto Delete Spams",
     "required" : true,
   "value" : "true"
-    },
-        
-"GROUP_ONLY_MSG" :{
-    "description" : "TYPE ONLY GROUP MSG",
+},  
+"ALIVE_LOGO" :{
+    "description" : "alive logo",
     "required" : true,
-  "value" : "*Sorry... Bot Is Only Work In Group*\n\n*https://chat.whatsapp.com/GJ9bAPxYpktAnqbXVsnRuf*"
-    },
-        
-        "WELCOME_MSG" :{
-    "description" : "TYPE WELCOME MSG",
+  "value" : "https://img.phonandroid.com/2019/05/whatsapp-publicit%C3%A9s-2020.jpg"
+},
+"FOOTER" :{
+    "description" : "Footer Name",
     "required" : true,
-  "value" : "*HELLO WELCOME TO OUR GROUP*"
-    },
-  
-                "BYE_MSG" :{
-    "description" : "TYPE BYE MSG",
-    "required" : true,
-  "value" : "*BYE BRO*"
-    },
-        
-        "ALIVE_MSG" :{
-    "description" : "TYPE ALIVE MSG",
-    "required" : true,
-  "value" : "*IM ALIVE NOW* Runtime ⏳: _${runtime(process.uptime())}"
-    },
-        
-"CALL_BLOCK" :{
-    "description" : "IF YOU NEED TO ON THIS TYPE : true",
-    "required" : true,
-  "value" : "false"
-    },
-      
-"AUTO_BLOCK212" :{
-    "description" : "IF YOU NEED TO ON THIS TYPE : true",
-    "required" : true,
-  "value" : "false"
-    },
-      
-"onlygroup" :{
-    "description" : "IF YOU NEED TO ON THIS TYPE : true",
-    "required" : true,
-  "value" : "false"
-    },
-    
-"AUTO_REACT" :{
-    "description" : "IF YOU NEED TO OFF THIS TYPE : false",
-    "required" : true,
-  "value" : "true"
-    },
-      
-"OWNER_REACT_EMOJI" :{
-    "description" : "TYPE ANY EMOJI TO OWNER REACT",
-    "required" : true,
-  "value" : "🧑"
-    },
-      
-"REACT_NUMBER" :{
-    "description" : "TYPE OWNER NUMBER TO OWNER REACT",
-    "required" : true,
-  "value" : "947634278433"
-    },
-      
-"OWNER_NUMBER" :{
-    "description" : "TYPE OWNER NUMBER",
-    "required" : true,
-  "value" : "947634278433"
-    },
-      
-"OWNER_NUMBER2" :{
-    "description" : "TYPE ANY NUMBER",
-    "required" : true,
-  "value" : "947634278433"
-    },
-    
-"BOT_NAME" :{
-    "description" : "TYPE BOT NAME",
-    "required" : true,
-  "value" : "𝐕𝐈𝐇𝐀𝐍𝐆𝐀 𝐌𝐃"
-    },
-      
+  "value" : "៚ᴠɪʜͥᴀɴͣɢͫᴀ ʏᴛ͢⁸⁵⁴¹⃟✦⃝̮̮〽️"
+},
 "OWNER_NAME" :{
-    "description" : "TYPE OWNER NAME",
+    "description" : "Owner Name",
     "required" : true,
-  "value" : "ᴠɪʜͥᴀɴͣɢͫᴀ ʏᴛ"
-    },
-      
-"GROUP_LINK" :{
-    "description" : "TYPE GROUP LINK",
-    "required" : true,
-  "value" : "https://chat.whatsapp.com/GJ9bAPxYpktAnqbXVsnRuf"
+  "value" : "៚ᴠɪʜͥᴀɴͣɢͫᴀ ʏᴛ͢⁸⁵⁴¹⃟✦⃝̮̮〽️"
 },
-      
-  "GROUP_LINK2" :{
-    "description" : "TYPE GROUP LINK 2",
+    "OWNER_NUMBER" :{
+    "description" : "Owner Number",
     "required" : true,
-  "value" : "https://chat.whatsapp.com/GJ9bAPxYpktAnqbXVsnRuf"
+  "value" : "+44 7441 466940"
 },
-    
-"PACK_NAME" :{
-    "description" : "TYPE ANY NAME",
+    "SONG_DOWN" :{
+    "description" : "Song downloading txt",
     "required" : true,
-  "value" : "STICKER BY VIHANGA MD"
+  "value" : "*📥 ඔබේ ගීතය Download කරමින් පවතී...*"
 },
-  
-"CAP_NAME" :{
-    "description" : "TYPE ANY NAME",
+        "SONG_UP" :{
+    "description" : "Song uploading txt",
     "required" : true,
-  "value" : "*BY VIHANGA MD*"
+  "value" : "*📤 ඔබේ ගීතය Upload කරමින් පවතී...*"
 },
-    
-"IMG_URL" :{
-    "description" : "UPLOAD YOURE PHOTO TO IMGBB AND TYPE URL",
+            "VIDEO_DOWN" :{
+    "description" : "video down txt",
     "required" : true,
-  "value" : "https://telegra.ph/file/88d6fdeff08bbc4945901.jpg"
+  "value" : "*📥 ඔබේ වීඩියෝව Download කරමින් පවතී...*"
 },
-  
-  "YT_URL" :{
-    "description" : "IF U HAVE YT CHANNEL TYPE URL",
+                "VIDEO_UP" :{
+    "description" : "video up txt",
     "required" : true,
-    "value" :"https://youtu.be/Z9rIR0Vopb8"
-    }
+  "value" : "*📤 ඔබේ වීඩියෝව Upload කරමින් පවතී...*"
+},
+                        "FILE_DOWN" :{
+    "description" : "video up txt",
+    "required" : true,
+  "value" : "*📥Downloading your file...*"
+},
+                    "FILE_UP" :{
+    "description" : "video up txt",
+    "required" : true,
+  "value" : "*📤Uploading your file...*"
+},
+                        "CAPTION" :{
+    "description" : " caption",
+    "required" : true,
+  "value" : "*𝙳𝙾𝚆𝙽𝙻𝙾𝙰𝙳𝙴𝙳 𝙱𝚈 𝙰𝚂𝚃𝚁𝙾-𝙼𝙳*"
+},
+                        "BUTTON" :{
+    "description" : "alive button txt",
+    "required" : true,
+  "value" : "Youtube"
+},
+                            "BUTTONURL" :{
+    "description" : "alive button url",
+    "required" : true,
+  "value" : "youtube.com/hjwn7skv"
+}, 
+                           "onlygroup" :{
+    "description" : "onlygroup",
+    "required" : true,
+  "value" : "false"
+} 
     },
   
     "buildpacks": [
